@@ -1,0 +1,409 @@
+PROBLEMS WITH SOLUTION SIZE 1-5
+PROBLEM: Prove '(A&B),A|-B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B),A|-A&B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B),B|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|(C&D),A&C|-((A&B)|(C&D))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A&B)|-~(A&B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|(C&D),A,C|-((A&B)|(C&D))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&B|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|-A|B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P&Q, P |- Q' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B),(C->A)|-(C->A)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&(A|B))|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A,B|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A |- (A|B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,A|-B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A, A->B |- B ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->C,C,A|-C&C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),(B|D),A|C|-(A|C)&(A|C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),A|C,B&D|-(A|C)&(A|C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),A|C,B&D|-(A|C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&(B|C)|-A&(B|C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C)&(C->D),A|E,D&E|-(A|E)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|-(A&B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,B,A|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A,~A|-B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->(A->B)),A|-B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P&Q) |- P' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,B->C,A|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&(B->C),B|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),B,A|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '((A&B)->C),A,B|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,A,B|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->C,A|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->(C|D),A&B,C&D|-(C|D)&(C|D)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),A|C,B&D|-D&D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A |- A&A ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B|C),B&C,A|-(B|C)&(B|C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C),A&C|-C&C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A,A|-B'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C)&(C->D),A&D|-D&D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->C,B|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),A,B|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P&Q)&R |- Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,C&~A|-B|C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|-A|B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),B->D,A|-D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-A->(B|A)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|-(B->A)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->(C&D),A|-D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->C,~C,A|-C&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (P&Q)->P ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),D->(A->C),(D&A)|-B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&B,C&D|-B&D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P&Q |- P->Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A |- ~~A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~~A |- A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P&Q)->R, Q->P, Q |- R ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A&(A|B))->A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- A->A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->(Q&R), P |- Q' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|-((A->B)->B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)|-((C->A)->(C->A))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,A->(B->C),A|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A,B,(A&B)->(C&D)|-D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|-A->B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- A->(A|B) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),A->B,A|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P&Q |- Q&P ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&B,C&D|-A&D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A,B,(A&B)->(C&D)|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)->A,B|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->(A->B))|-(A->B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A&~B),A|-B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A,~B|-~(A&B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B, ~B |- ~A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A->~B,B|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)->(A->C),B|-(A->C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B),(B->~C)|-(A->~C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),|-A->C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B),(~C->A)|-(~C->B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A |- (~A->B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(~A->A) |- A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,B|-(A->C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),B|-(A->C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,(A&C)|-(B&C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '((A->B)&(B->C)),A|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Q&P, R |- P&(R&Q) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,~C|-~(A&B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&B,B->C|-A&C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->Q, Q->R |- P->R ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),(B&A)|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&~C),|-A->B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B),(~B->C)|-(A->(B|C))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,A|-B->C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,B->C,C->D,D->E,A|-E' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,B->(C&D),C->E,A|-E' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '((P&Q)->Q)->(Q->P) |- Q->P ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A&B),B|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~P |- P->Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),A&B|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->(Q&R) |- P->Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C),A|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P&~P |- Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&B,C|-(A&C)&B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B|C),~(B|C)|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~~A|-A|B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A|B)|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->~P |- ~P ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->~B, B |- ~A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A&B), A |- ~B'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),(A&B)|-C'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&(B->~C),C|-~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A&B),A|-A&~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),~C|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,B->C,~C|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,A->C,B->C|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,B->C,C->D|-A->D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A->B,~(B|C)|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->Q, P&~Q |- R ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C)|-A->B|C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,(D&E)->C,(A&B)|(D&E)|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P|Q |- Q|P ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),~B|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),D->(A->C)|-(D&A)->B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|(A&~B) |- A ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- P->((P->Q)->Q) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->(Q->R), P->Q |- P->R ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),A,~C|-~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)|Q, P |- Q' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)&(P->R), P |- (Q&R)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '((P&Q)->Q)->(Q->P), Q |- P' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A |- (B->(A&B))' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->P)->Q, (Q->R) |- R' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(~A->B),(~A->~B)|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)->(A->C),B,A|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|(A&B))|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B),(A->C)|-A->(B&C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&(B->C)|-(A&B)->C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->Q, Q->R |- P->(Q&R) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&(B->C),~C|-~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- A->(B->A)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A->B)->((C->A)->(C->A))' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-~(A&~A)->(A->A)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->C, B->C, A|B |- C' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->Q, P->(Q->R) |- P->R ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Q->(Q&~Q) |- ~Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P|Q, (P->Q) |- Q' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A|-~(A&B)'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B, ~A->B, A|~A |- B ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~(A&~A) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEMS WITH SOLUTION SIZE 6-10
+PROBLEM: Prove 'A|B,A->C,B->C|-A|C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~A->(A->B) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A->~A)->~A ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (~A->A)->A ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '((A->B)&(B->C))|-(A->C)'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A->B, ~B |- A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,(A|C)|-(B|C)'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B, ~B |- A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'B->(A->C) |- (A&B)->C' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C |- B->(A->C)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&B |- ~(A->~B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~B->~A |- A->B' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,B->(C&D),C->E|-A->E' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-((A->B)->C)->((A->B)&A->C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A|B,A|-B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(A->B)->(A->(B|C))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(L&M)->~P, I->P, M, I |- ~L ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A->(A->B))->(A->B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),~C|-~A|~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&~B|-~(A->B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P&(Q&R) |- (R&P)&Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->(Q->R) |- Q->(P->R) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P|Q |- P|(Q|R) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),B->D,C->E,A|-D&E' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B|C),B->D,C->D,A|-D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,B->C,~C|-~A&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,B->C,C->D,~D|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C)|-A->C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(P->Q) |- ~Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(P&Q)|-P->~Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,B->C,C->D,D->E|-A->E' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->(Q->R) |- (P&Q)->R ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|(B&C),~A|-B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,~A->C,B->C|-A|C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B |- (A&C)->(B&C) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P&Q, (R&S)&T |- (P&S)&T ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A->B |- ~B->A ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- A->(~A->B) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)->(P->R) |- Q->(P->R) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)->P |- Q->P ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C |- A->(B->C) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- A->(B->(A&B)) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->(C&D),A,C|D|-(C&D)&(C&D)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(~A->B)|-((~A->~B)->A)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(A&(B->C))->((A&B)->C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(Z&K)|(K&M), K->D |- D ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A|(A&B))->A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P|Q, ~P |- Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B |- ~(A&~B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,C->D|-(A&C)->(B&D)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,A->(C&D),B->(E&D)|-D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B),(~A->C)|-(~B->C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C),~C|-~A'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|~B) |- (~A->~B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->(B->C))|-((A->B)->(A->C))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|~B),~A|-(~B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->C)|(B->C),(A&B) |- C' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->(B&C),C->~A,A|-~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B),(C->B)|-(((A|C)->B))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A|-~((A&B)&C)'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->A)->B|-(B->C)->C'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C, A |- (B->C)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)|(P->R), P |- (Q|R)'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),(A&C)|-(B&D)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->(C|D),A&B,~C|-D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B|C),~B,A|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)|Q |- P->Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(P->Q) |- P ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A|B,~A->C,B->D|-C|D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,~A|-B&~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,(D&E)->F,(A&B)|(D&E)|-C|F' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P|Q |- (P->Q)->Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),A&~C|-~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A |- (~B->~(A&B))' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->(C|D),(E&F)->(G|H),(A&B)|(E&F)|-(C|D)|(G|H)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),~C|-A->~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A&B)|C,A,B|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,~A|-B|C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B|C),A,~B|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),~C|-~(A&B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,B->(C&D),A->(C&E)|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(~B->C),A|C|-B|C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|(B&C),A->D,(B&C)->E|-D|E' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C)&(C->D),A|-D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,A->C,B->D|-C|D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,~C|-A->~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)&(P->R) |- P->(Q&R) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ((A->B)&(B->C))->(A->C) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~(A&B)->(A->~B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A->B)->(~B->~A) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->C,~C,~~A|-C&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B |- (A|C)->(B|C) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->C,(C->D)&~D|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->C,D->A,E->B,D|E|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),C->D|-~D->~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),A|C,~B|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(~A->~B)->(B->A)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,B->C,~(A->C)|-A&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&B,~(A->C)|-A&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)->P |- P ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),D->E,A|D|-C|E' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A&B)->C,A,~C|-B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P&(~Q->~P) |- ~P|(Q&P) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A&B)->~(A->~B) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->(C|D),A,B,~C|-D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C),A&~C|-C&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)->B,~B|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)&~A|-B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B|C),~B,~C|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|~A,B->C|-C|~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A->(B->C))->(B->(A->C))' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- A|~A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(A->B)->((B->C)->(A->C))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A&~B) |- A->B' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~A|A ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)&(A->C) |- C|B ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(A->(B->C))->((A&B)->C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B),(C->~A)|-(A->(B&~C))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-~(A->B)->~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(~A->B)->(~B->A)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(A|C),(C->A)|-(B&A)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ((A&B)->C)->(A->(B->C)) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),A|C|-B|D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(~A->C)|-(~B->C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,C->~A|-B|~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A->(B->C))->((A->B)->(A->C))' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A&~B |- ~(A|B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A|B) |- ~A&~B' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C) |- ~C->~A ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->C)|(B->C) |- (A&B)->C ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,~D,B|D|-A->C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C)&(C->D)|-A->D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D) |- (A&C)->(B&D) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A|B)|-~B&~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C),A|D,~D|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),D->(E&F),A|D|-B|E' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P&Q)->(Q&R), R->~P |- P->~Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- A->(~B->~(A&B)) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C),A|C|-B|C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->(B|C)),(A&~B)|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&(B|C) |- (A&B)|(A&C)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B |- ~(~A&~B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&B |- ~(~A|~B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A->B |- A|B' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-((A->B)&(A->C))->(A->(B&C))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->(B|C)),~B|-(A->C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&(~B|C)|-(A&~B)|(A&C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-((A->B)&(A->~B))->~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,~A&~B|-C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B|C),~C|-A->B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&B,~(C|D)|-~C&~D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&B,C|D|-(A&C)|(B&D)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&~B,B|C|-A&C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (~A->B)->((~A->~B)->A)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B),(C->D)|-(A|C)->(B|D)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P&(Q|R), P->~R |- Q|E ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~P->(Q&R), ~(R|P) |- ~Q ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)|(P->R) |- P->(Q|R) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),A|C,~B|-D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|(C&D),~A,~C|-~((A&B)|(C&D))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C),A|C|-C|A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C) |- (A->B)&(A->C)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->A),(A|B)|-(A&B)'using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-~(A->B)->A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A|~B |- ~(A&B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A|A |- A|(A->B) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ((A->B)->A)->A' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B |- ~A->B' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (~A|B)->(A->B) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C)&(C->D),~D|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),~B|~C|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B|C),~B&~C|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|(C&D),A->~(B|E)|-D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)->Q |- ~Q->P ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&(B|~C),~B|-A&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B,~(B|C)|-~A&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(A->B)->((~C|A)->(~C|B))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~F->G, F->H |- G|H ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&~(B|C)|-~B&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(A|B)->(~B->A)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEMS WITH SOLUTION SIZE 11-15
+PROBLEM: Prove '~(~A|~B) |- A&B' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-((A->B)|(A->C))->(A->(B|C))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->(C&D) |- (A->C)&(B->D)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->B |- ~A|B' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-~(~A|~B)->(A&B)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-((A|B)->C)->((A->C)&(B->C))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B),(~A|C)|-(B|C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->C) |- ((B->C)->((A|B)->C))' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|(B&C) |- (A|B)&(A|C)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|(A&C) |- A&(B|C)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A&(B|C))->((A&B)|(A&C)) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(A->(B&C))->((A->B)&(A->C))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P|Q)|R |- P|(Q|R) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P|Q)->(Q&P) |- (P->Q)&(Q->P) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(Q->R)&(Q|P) |- (P->Q)->(R&Q) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P->Q)&(Q->P) |- (P|Q)->(P&Q) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->C,~C|-~A&~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|(C&D),~A&~C|-~((A&B)|(C&D))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~(A->B)->(A&~B) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->(C|D),A&B,~C&~D|-(C|D)&~(C|D)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~(A|B)->(~A&~B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A&B)->~(~A|~B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A|~B)->(~A->~B) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ((A->B)&(C->D))->((A&C)->(B&D)) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->~(B&C),D->(A->C)|-(D&A)->~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C)&(C->D),A&~D|-D&~D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B|C),~B&~C,A|-(B|C)&~(B|C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A->C)->((B->C)->((A|B)->C)) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),A|C,~B&~D|-D&~D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,(D&E)->F,(A&B)|(D&E),~C&~F|-((A&B)|(D&E))&(~(A&B)&~(D&E))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B|C),B->D,C->E,~D&~E|-~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A|B |- A->B' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(A->B)&(~A->B)->B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)&(A|C) |- A|(B&C)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,~(A|C)|-B&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- P|(P->Q) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A->B)|(B->A)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C)&(C->D),A|D|-D|A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(~A&~B) |- A|B' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B->C),~C|-~A|~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-((A->B)|(C->D))->((A&C)->(B|D))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|(B&C),~A|-B&C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-(A->B)&(C->D)->((A|C)->(B|D))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A|B,~(A&B)|-~A|~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A|B)->C,~C&~B|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->C,~C|-~A|~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|(C&D),~(A&B)|-C&D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->(C&D),~D|-~A&~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (A->(B|C))->((A&~B)->C) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->(C&D),A,~C|~D|-(C&D)&~(C&D)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A->(B&C),D->(E&F),A|D,~C&~F|-~A&~D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),A|C,~B&~D|-~(A|C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->(C&D),~C|-~A&~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A|B)->C,~(C|B)|-A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),(B->E)&(D->F),A|C|-E|F' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~(A->B) |- (A&~B)' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),A|C,~B&~D|-(A|C)&~(A|C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),~(B|D),A|C|-(A|C)&~(A|C)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~((P&~P)|(Q&~Q)) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (P->Q)|(Q->R) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C),A|~C|-C|~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'A&(B|~C),~(A&B)|-A&~B&~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|-((A&B)|(A&C))->(A&(B|C))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(C->D),~B|~D|-~A|~C' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|(C&D),~A|-C&D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEMS WITH SOLUTION SIZE 16-37
+PROBLEM: Prove '(A->B)&(B->C)&(C->D),A|E,~D&~E|-~(A|E)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P|Q)|(R|S) |- (P|S)|(R|Q) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C)&(C->D),A|~D|-D|~A' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->(C|D),~C&~D,A|-A&~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A->B)&(B->C)&(C->D),(E->F)&(F->G)&(G->H),A|E|-D|H' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->(Q|R) |- (P->Q)|(P->R) ' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~A->B,C|~B,A->(D|E),~C&~E|-D' using the natural deduction method. Only one final answer,surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A|B)->(C&D),~C|~D|-~A&~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)|(C&D),~A|~B|-C&D' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(A&B)->(C|D),~C&~D|-~A|~B' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.

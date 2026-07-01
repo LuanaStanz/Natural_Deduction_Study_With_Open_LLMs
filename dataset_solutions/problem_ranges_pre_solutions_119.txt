@@ -1,0 +1,116 @@
+PROBLEMS WITH SOLUTION SIZE 1-5
+PROBLEM: Prove 'P(a), Q(a) |- Ex (P(x)&Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)->Q(x)), P(a) |- Q(a)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- P(x)->(P(x)|Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P->Q(x)), P |- Ax Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax P(x)->B, Ax P(x), B->Q(b) |- Ex Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (H(x)&M(x)), ~Ex ~H(x) |- Ax M(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax P(x) |- Ax (P(x)|Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)&Q) |- Ax P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax ((P(x)->Q(x))&(Q(x)->P(x))) |- Ax (P(x)->Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex P(x), Ax (P(x)->Q) |- Q' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)&Q(x)) |- Ax Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex (P(x)->Q(x)), Ax P(x) |- Ex Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (H(x)&M(x)), Ax ~H(x) |- Ax M(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- P(x)->~~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex P(x), Ax (P(x)->Q(x)) |- Ex Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~~P(x)->P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)->Q(x)), Ax P(x) |- Ax Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEMS WITH SOLUTION SIZE 6-10
+PROBLEM: Prove 'Ax P(x) |- ~Ex ~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex P(x) |- ~Ax ~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax ~P(x) |- ~Ex P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex ~P(x) |- ~Ax P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->Ax Q(x) |- Ax (P->Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex Ay P(x,y) |- Ay Ex P(x,y)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P&Ax Q(x) |- Ax (P&Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex (P(x)&Q(x))->Ex P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~Ex ~P(x) |- Ax P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '(P(a)->Q(a))&Ax (P(x)->Q(x)) |- P(b)->Q(b)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex (P(x)&Q(x)), Ax (P(x)->R(x)) |- Ex R(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex (P->Q(x)) |- P->Ex Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~Ex P(x) |- Ax ~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P->Q(x)) |- P->Ax Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax Ay P(x,y) |- Ay Ax P(x,y)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex (P(x)->Q) |- Ax P(x)->Q' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)->Q(x))&Ax P(x) |- Ax Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)->(Q(x)&R(x))) |- Ax (P(x)->Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax P(x)&Ax Q(x) |- Ax (P(x)&Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex (P(x)->Q(x)) |- Ax P(x)->Ex Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)->Q(x)), Ax (Q(x)->R(x)), Ex P(x) |- Ex R(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex P(x), Ax Ay (P(x)->Q(y)) |- Ay Q(y)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~Ex (P(x)&~P(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex (T(x)&K(x))->(Ex T(x)|Ex K(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax ((P(x)->Q(x))&(Q(x)->P(x))) |- Ax P(x)->Ax Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax (Ey P(y)->Q(x))->(Ey P(y)->Ax Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)->Q(x)), ~Ex Q(x) |- ~Ex P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex (P(x)&Q) |- Ex P(x)&Q' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (Q(x)->R(x)), Ex (P(x)&Q(x)) |- Ex (P(x)&R(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax ~(P(x)&~Q(x)), Ax ~Q(x) |- Ax ~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)|P(x)) |- Ax P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax ~P(x)->~Ex P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex P(x)->~Ax ~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex (P->Q(x))->(P->Ex Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~Ex P(x)->Ax ~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax ~(H(x)&~M(x)), Ex ~M(x) |- Ex ~H(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (H(x)->M(x)), Ax (M(x)->P(x)) |- Ax (H(x)->P(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax ~(H(x)&~M(x)), Ex ~M(x) |- ~Ax H(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)->R(x)), Ax ~R(x) |- Ax ~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~Ex ~P(x)->Ax P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex ~P(x)->~Ax P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax Ay P(x,y)->Ay Ax P(x,y)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax P(x)->~Ex ~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax ~(H(x)&~M(x)), Ax H(x) |- Ax M(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex (P(x)->Q)->(Ax P(x)->Q)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax (P->Q(x))->(P->Ax Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (H(x)->M(x)) |- Ax (~M(x)->~H(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex (P(x)|Q(x)) |- Ex P(x)|Ex Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)&Q(x)) |- Ax P(x)&Ax Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~Ax P(x) |- Ex ~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~Ax ~P(x) |- Ex P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax (P(x)->Q(x))->(Ax P(x)->Ax Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex (P(x)&~Q(x)) |- ~Ax (P(x)->Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax P(x)->(Ax ~Q(x)->Ax (P(x)&~Q(x)))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (~M(x)->~H(x)) |- Ax (H(x)->M(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (H(x)|M(x)), Ax ~H(x) |- Ax M(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (H(x)|M(x)), Ex ~H(x) |- Ex M(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (H(x)|M(x)), ~Ex H(x) |- Ax M(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)->S(x)), Ay (P(y)->T(y)) |- Az (P(z)->(S(z)&T(z)))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax (P(x)->Q(x))->(Ex P(x)->Ex Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex (P(x)&Q(x)) |- Ex P(x)&Ex Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~Ex (P(x)&Q(x)) |- Ax (P(x)->~Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (~H(x)|M(x)) |- Ax (H(x)->M(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (~H(x)|M(x)) |- Ax (~M(x)->~H(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (H(x)|M(x)), Ax (H(x)->P(x)), Ax (M(x)->P(x)) |- Ax P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex (P(x)&Q)->(Ex P(x)&Q)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax (P(x)->(Q(x)&R(x)))->(Ax P(x)->Ax Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex (P(x)|Q)->(Ex P(x)|Q)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEMS WITH SOLUTION SIZE 11-15
+PROBLEM: Prove '|- Ax (P(x)->~Q(x))->~Ex (P(x)&Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex P(x)|Ex Q(x) |- Ex (P(x)|Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex (P(x)->Ay Q(y))->(Ax P(x)->Ay Q(y))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax (P(x)&Q(x))->(Ax P(x)&Ax Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~Ax ~P(x)->Ex P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~Ax P(x)->Ex ~P(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax ~(H(x)&~M(x)), ~Ax M(x) |- ~Ax H(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex (P(x)|Q(x))->(Ex P(x)|Ex Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex (P(x)&Q(x))->(Ex P(x)&Ex Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- ~Ex (P(x)&~Q(x))->Ax (P(x)->Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex (F(x)&G(x)), Ax (H(x)->~G(x)) |- Ex (F(x)&~H(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (H(x)->M(x)) |- Ax (~H(x)|M(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (~M(x)->~H(x)) |- Ax (~H(x)|M(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (~P(x)|~Q(x)) |- ~Ex (P(x)&Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)->Q(x)), Ax (Q(x)->R(x)) |- Ex (P(x)&S(x))->Ex (R(x)&S(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (Ax P(x)|Ax Q(x))->Ax (P(x)|Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax (P(x)|Q) |- Ax P(x)|Q' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '~Ex (P(x)|Q(x)) |- Ax (~P(x)&~Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ax (P(x)|Q(x))->(Ax ~P(x)->Ax Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax ~(H(x)&~M(x)), ~Ax M(x) |- Ex ~H(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax ~(P(x)|Q(x)) |- Ax ~P(x)&Ax ~Q(x)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ex ~(P(x)&Q(x)) |- Ex (~P(x)|~Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEMS WITH SOLUTION SIZE 16-37
+PROBLEM: Prove '|- Ex Ay (P(x)->P(y))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'Ax P(x)->Q |- Ex (P(x)->Q)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- (Ax P(x)->Q)->Ex (P(x)->Q)' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove '|- Ex (P(x)->Ax P(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
+PROBLEM: Prove 'P->Ex Q(x) |- Ex (P->Q(x))' using the natural deduction method. Only one final answer, surrounded by <proof>...</proof>, using the notation described.
